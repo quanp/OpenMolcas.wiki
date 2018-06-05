@@ -21,7 +21,7 @@ Note that only the version with the Open Multi-Processing (OpenMP) is supported,
 
 In order to efficiently run the CheMPS2–Molcas interface, it is advisable to compile either serial or parallel Molcas with MPI. An example:
 
-`-DCHEMPS2=ON -DCHEMPS2_DIR=/path/to/chemps2/binary`
+`-DCHEMPS2=ON -DCHEMPS2_DIR=/path/to/chemps2/binary -DHDF5=ON`
 
 Before testing the CheMPS2–Molcas interface, make sure to increase stack size, export OMP_NUM_THREADS, the CheMPS2 binary, and all the required libraries for CheMPS2.
 
