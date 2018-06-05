@@ -12,7 +12,7 @@ Make sure that both `libhdf5_fortran.so` and `libhdf5.so` are generated.
 
 For installation of CheMPS2, consult http://sebwouters.github.io/CheMPS2/sourcecode.html
 
-Note that only the version with the Open Multi-Processing (OpenMP) is supported, thus build CheMPS2 with:
+Note that **only** the version with the Open Multi-Processing (OpenMP) is supported, always build CheMPS2 with:
 
 `-DWITH_MPI=OFF`
 
@@ -23,7 +23,7 @@ In order to efficiently run the CheMPS2–Molcas interface, it is advisable to c
 
 `-DCHEMPS2=ON -DCHEMPS2_DIR=/path/to/chemps2/binary -DHDF5=ON`
 
-Before testing the CheMPS2–Molcas interface, make sure to increase stack size, export OMP_NUM_THREADS, the CheMPS2 binary, and all the required libraries for CheMPS2.
+Before testing the CheMPS2–Molcas interface, make sure to increase stack size, setting the number of threads, export the location of the CheMPS2 binary as well as all required libraries for CheMPS2.
 
 `ulimit -s unlimited`
 
