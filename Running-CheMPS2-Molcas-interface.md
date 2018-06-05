@@ -1,5 +1,11 @@
 # **1. Keywords**
 
+**CISOlver**
+
+Specify the DMRG solver for Molcas. Use CISolver = CheMPS2 in order to run CheMPS2-Molcas interface.
+
+***
+
 **DMRG**
 
 Specify maximum number of renormalized states (or virtual bond dimension _m_) in each microiteration in DMRG calculations. _m_ must be integer and should be at least 500.
