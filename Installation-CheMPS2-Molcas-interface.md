@@ -1,5 +1,3 @@
-**1. Installation of CheMPS2–Molcas interface for DMRG calculations**
-
 The CheMPS2–Molcas interface, based on the Block–Molcas interface, can support DMRG-SS-CASPT2 and DMRG-SA-CASPT2 calculations. It requires the following components:
 
 * HDF5: https://support.hdfgroup.org/HDF5
